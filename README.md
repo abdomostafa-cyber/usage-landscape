@@ -1,6 +1,8 @@
-# claude-landscape
+# usage-landscape
 
 A Claude Code theme mod that puts an animated northern valley behind the conversation, driven by your usage limits.
+
+> An independent, community-made theme for Claude Code. Not affiliated with, sponsored by or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.
 
 - **5-hour limit = time of day.** A fresh session is sunrise in the east; the sun arcs west as you use it and sets at the limit. When the limit is used up it's night, and the creatures sleep.
 - **7-day limit = season.** The week runs from high summer through autumn into a winter where nothing lives. When the weekly limit is used up it's a dark winter night.
@@ -14,17 +16,17 @@ The backdrop shows in the Claude desktop app's Code tab. Terminal and editor ses
 In a Claude Code terminal session:
 
 ```
-/plugin install usage-landscape --marketplace abdomostafa-cyber/claude-landscape
+/plugin install usage-landscape --marketplace abdomostafa-cyber/usage-landscape
 ```
 
 Answer `y` to add the marketplace, then pick the **user** scope so it loads in every project.
 
-In the desktop app: click **+** next to the prompt box, then **Plugins**, **Manage plugins**, **Add marketplace**, **Add from a repository**, and enter `abdomostafa-cyber/claude-landscape`. Then add the **usage-landscape** plugin.
+In the desktop app: click **+** next to the prompt box, then **Plugins**, **Manage plugins**, **Add marketplace**, **Add from a repository**, and enter `abdomostafa-cyber/usage-landscape`. Then add the **usage-landscape** plugin.
 
 From a terminal:
 
 ```
-claude plugin install usage-landscape --marketplace abdomostafa-cyber/claude-landscape
+claude plugin install usage-landscape --marketplace abdomostafa-cyber/usage-landscape
 ```
 
 ## Commands
@@ -65,7 +67,7 @@ The mod collects no data. It reads only your usage limits (5-hour and 7-day perc
 
 ## Support
 
-Open an issue on [GitHub](https://github.com/abdomostafa-cyber/claude-landscape/issues) for bugs, questions or ideas. Report security concerns privately. See [SECURITY.md](SECURITY.md).
+Open an issue on [GitHub](https://github.com/abdomostafa-cyber/usage-landscape/issues) for bugs, questions or ideas. Report security concerns privately. See [SECURITY.md](SECURITY.md).
 
 ## License
 
