@@ -1,0 +1,11 @@
+{
+  "name": "claude-landscape",
+  "owner": { "name": "abdomostafa-cyber" },
+  "plugins": [
+    {
+      "name": "usage-landscape",
+      "source": "./",
+      "description": "An animated northern-valley backdrop for Claude Code: the 5-hour limit is the time of day, the 7-day limit is the season"
+    }
+  ]
+}

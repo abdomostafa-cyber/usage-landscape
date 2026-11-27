@@ -1,0 +1,1 @@
+{ "name": "usage-landscape", "version": "0.1.0", "description": "An animated landscape backdrop: the 5-hour limit is the time of day, the 7-day limit is the season", "types": "./types/index.d.ts" }
